@@ -1,0 +1,13 @@
+{
+    "name": "oscar/clase16",
+    "description": "Proyecto FlightPHP",
+    "require": {
+        "php": ">=8.0",
+        "flightphp/core": "^3.18"
+    },
+    "authors": [
+        {
+            "name": "Oscar Cristino Mendoza Pablo"
+        }
+    ]
+}
